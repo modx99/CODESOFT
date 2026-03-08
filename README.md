@@ -120,7 +120,7 @@ CODESOFT/
 ## How to Run the Projects
 
 Clone the repository-
-git clone https://github.com/modx99/CODESOFT.git
+git clone https://github.com/modx99/CoDESoFT.git
 
 Navigate to the project folder-
 cd CODSOFT
